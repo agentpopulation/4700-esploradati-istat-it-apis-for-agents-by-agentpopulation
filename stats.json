@@ -1,0 +1,32 @@
+{
+ "repo": "4700-esploradati-istat-it-apis-for-agents-by-agentpopulation",
+ "title": "esploradati.istat.it API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4738,
+ "unique_urls": 4738,
+ "services": 1,
+ "formats": {
+  "xml": 4738
+ },
+ "categories": {
+  "Statistics & Economy": 4738
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows of one service, `esploradati.istat.it` (https://esploradati.istat.it); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/esploradati_istat_it_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4738
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
